@@ -1,0 +1,11 @@
+product_id,source,location,created,has_mobile,has_email
+20,Existing Client,Bangalore,2018-10-15 10:30,1,1
+15,Call,Other Locations,2018-10-15 14:00,0,0
+19,Customer Referral,Chennai,2018-10-16 09:45,1,1
+9,Website,Hyderabad,2018-10-17 16:30,0,1
+18,Live Chat-Direct,Bangalore,2018-10-17 11:00,1,1
+27,US Website,USA,2018-10-18 12:00,1,0
+5,Call,Mumbai,2018-10-19 17:30,1,0
+10,Existing Client,Delhi,2018-10-20 10:00,1,1
+21,By Recommendation,Pune,2018-10-21 15:30,0,1
+,Website,,2018-10-22 09:15,0,1
