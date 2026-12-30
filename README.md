@@ -1,8 +1,17 @@
 # LeadIQ — FicZon Sales Effectiveness Prediction
 
+[![Streamlit App](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B)](https://leadiq-sales-effectiveness.streamlit.app/)
+
+## Live Application
+
+[Launch LeadIQ](https://leadiq-sales-effectiveness.streamlit.app/)
+
+Explore single lead prediction, batch prediction, 
+sales analytics and model performance.
+
 PRCL-0019 | Vijayaraja Selvam | DataMites
 
-A local Streamlit demo for sales lead prioritization. It uses the original fitted CatBoost preprocessing/model pipeline, saved threshold of 0.30, the uploaded model performance reports, and four historical aggregate tables recovered from the executed notebook. No retraining is performed; no raw customer data or MySQL credentials are included.
+An interactive Streamlit application for sales lead prioritization. It uses the original fitted CatBoost preprocessing/model pipeline, saved threshold of 0.30, the uploaded model performance reports, and four historical aggregate tables recovered from the executed notebook. No retraining is performed; no raw customer data or MySQL credentials are included.
 
 ## Local setup (macOS)
 
@@ -47,6 +56,6 @@ Test recall 83.55%, precision 59.84%, accuracy 67.06%, ROC-AUC 0.7860, Average P
 - `.streamlit/config.toml`: theme and upload settings
 - `tests/`: automated model and app checks
 
-## Publishing later
+## Data Privacy
 
-The package is for private local review. Confirm permission to share the serialized trained model and historical aggregate analytics before GitHub or public cloud deployment. Do not upload the confidential dataset, database information or raw records. The app does not require MySQL or the original notebook to run.
+This project is published with permission for educational and portfolio purposes. The original confidential dataset and database credentials are not included.
